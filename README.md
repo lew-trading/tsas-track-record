@@ -10,6 +10,7 @@ Start of trading: 2026-10-12
 ## Documents
 - [Investment Mandate](MANDATE.md)
 - [Strategy Description](STRATEGY.md)
+- [Performance](PERFORMANCE.md)
 - [Changelog](CHANGELOG.md)
 
 ## Independent Timestamps (Internet Archive)

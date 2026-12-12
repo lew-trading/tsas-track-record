@@ -1,10 +1,10 @@
 # Strategy Description – TSAS
 
 ## Philosophy
-TSAS takes large positions to capture small, high-probability
-moves. The aim is not to catch large trends, but to identify
+TSAS sizes positions to the account and to the conviction in the
+setup to capture high-probability moves. The aim is not to catch large trends, but to identify
 setups where a 1–10% move in the underlying is highly likely,
-and to amplify it with leveraged warrants. Many small,
+and to amplify it with leverage products. Many small,
 disciplined wins form the edge. Positions are entered and
 exited quickly, in both directions.
 
