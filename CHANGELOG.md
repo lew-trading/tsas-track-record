@@ -9,7 +9,10 @@ Changes (effective from 2026-12-12):
   by a maximum of 50% of NAV per position, with no minimum (section 6).
 - Capital and measurement: withdrawals, scope of the track record and
   valuation method documented (section 3).
-- New section 9: personal account dealing rules of an employer take
+- New section 9: trading pause from 2026-12-18 to 2027-06-14 for the
+  duration of an internship. No new positions; open positions are
+  held or closed; monthly reporting continues.
+- New section 10: personal account dealing rules of an employer take
   precedence over the mandate.
 
 Rationale: after the capital reduction a fixed EUR 10,000 minimum no

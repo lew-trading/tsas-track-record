@@ -72,11 +72,20 @@ conviction in the setup. See STRATEGY.md for details.
   benchmark; factsheet; archived broker statement (kept offline).
 - Annually: performance review including a mandate compliance check.
 
-## 9. Personal Account Dealing
+## 9. Trading Pause 2026-12-18 to 2027-06-14
+For the duration of the manager's internship at a bank no new
+positions are opened in this account.
+- Open positions may be held or closed, but not increased.
+- Proceeds remain in cash.
+- Valuation and reporting continue monthly as in section 8.
+- Trading resumes on 2027-06-15 at the earliest, subject to
+  section 10.
+
+## 10. Personal Account Dealing
 If the manager is employed by a regulated firm, that firm's personal
 account dealing rules take precedence over this mandate.
 
-## 10. Amendments
+## 11. Amendments
 Any change to this mandate is published as a new version with date
 and rationale in CHANGELOG.md. Previous versions remain in the
 git history.
